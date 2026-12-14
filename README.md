@@ -4,9 +4,7 @@ Landing page do ateliê Lucy Gama Ateliê — Pops e Icons personalizados, peça
 
 HTML, CSS e JavaScript puros. GSAP por CDN. Sem build, sem npm: dá para abrir o `index.html` com dois cliques e publicar direto na Vercel.
 
-## Estrutura
-
-Publicado em https://lucygamaatelie.vercel.app.
+Publicado em https://lucygamatelie.com.br. O endereço antigo, https://lucygamaatelie.vercel.app, e o `www` redirecionam para ele (regras em `vercel.json`).
 
 ## Estrutura
 
@@ -35,7 +33,7 @@ lucy-gama-artesanatos/
   `find . -name "*.html" -exec sed -i 's/5543999360866/55SEUNUMERO/g' {} +`
 - **Instagram** — `https://www.instagram.com/lucygartesanatos`, no rodapé e no `sameAs` do JSON-LD.
 - **Cidade** — Londrina/PR, no JSON-LD (`LocalBusiness` e `areaServed`), na meta description, no Open Graph e no rodapé.
-- **Domínio** — `https://lucygamaatelie.vercel.app`. Se mudar, trocar no `canonical`, no Open Graph e no JSON-LD de cada página, no `robots.txt` e no `sitemap.xml`.
+- **Domínio** — `https://lucygamatelie.com.br`, registrado no Registro.br. O DNS aponta para a Vercel: registros `A` em `@` e `CNAME` em `www`, com os valores que a Vercel mostra em Settings › Domains. Se mudar, trocar no `canonical`, no Open Graph e no JSON-LD de cada página, no `robots.txt`, no `sitemap.xml` e nos redirecionamentos do `vercel.json`.
 
 ## Fotos
 

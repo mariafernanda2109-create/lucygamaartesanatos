@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lucygamaatelie.vercel.app/sitemap.xml
+Sitemap: https://lucygamatelie.com.br/sitemap.xml
